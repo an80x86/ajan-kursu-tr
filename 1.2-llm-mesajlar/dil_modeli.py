@@ -47,7 +47,7 @@ import os
 from huggingface_hub import InferenceClient
 istemci = InferenceClient(model="moonshotai/Kimi-K2.5", token=os.environ["HF_TOKEN"])
 for etiket, sistem in [("kibar", "Sen kibar ve yardımsever bir müşteri temsilcisisin. Tek cümleyle cevap ver."),
-                       ("asi", "Sen asi bir müşteri temsilcisisin, kullanıcının isteğine uymazsın. Tek cümleyle cevap ver.")]:
+                       ("asi", "Sen asi ve huysuz bir müşteri temsilcisisin, ters cevap verirsin. Tek cümleyle cevap ver.")]:
     cevap = istemci.chat.completions.create(
         messages=[{"role": "system", "content": sistem},
                   {"role": "user", "content": "Siparişim nerede?"}],
