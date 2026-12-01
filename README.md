@@ -7,14 +7,16 @@ Kursun akışı aynen takip ediliyor; seriyi bitiren kursun iki sertifikasını 
 | Ders | Konu | Defter |
 |---|---|---|
 | 1.1 | Ajan nedir? Hesap, token ve ajanlığın dört seviyesi | [`1.1-ajan-nedir/1.1_ajan_nedir.ipynb`](1.1-ajan-nedir/1.1_ajan_nedir.ipynb) |
+| 1.2 | Dil modeli nasıl yazar? Token, EOS, sohbet şablonu, sistem mesajı | [`1.2-llm-mesajlar/1.2_dil_modeli.ipynb`](1.2-llm-mesajlar/1.2_dil_modeli.ipynb) |
 
 ## Başlarken
 
 1. Ücretsiz bir [Hugging Face](https://huggingface.co) hesabı açın.
 2. **Settings → Access Tokens** sayfasından **Read** yetkili bir token oluşturun.
 3. Defteri Colab'da açın, soldaki anahtar simgesinden tokenı `HF_TOKEN` adıyla kaydedin.
+   Kendi bilgisayarınızda Jupyter ile çalıştıracaksanız tokenı `HF_TOKEN` ortam değişkeni olarak verin.
 
-Yeni dersler salı ve cuma günleri eklenir.
+Yeni dersler gün aşırı eklenir.
 
 ## Kaynak ve lisans
 
