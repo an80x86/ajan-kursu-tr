@@ -10,6 +10,7 @@ Kursun akışı aynen takip ediliyor; seriyi bitiren kursun iki sertifikasını 
 | 1.2 | Dil modeli nasıl yazar? Token, EOS, sohbet şablonu, sistem mesajı | [`1.2-llm-mesajlar/1.2_dil_modeli.ipynb`](1.2-llm-mesajlar/1.2_dil_modeli.ipynb) |
 | 1.3 | Araçlar: tarif, `@tool` dekoratörü, modelin aracı metinle çağırması | [`1.3-araclar/1.3_araclar.ipynb`](1.3-araclar/1.3_araclar.ipynb) |
 | 1.4 | Düşünce → Eylem → Gözlem: ReAct döngüsünü kendi kodumuzla kurmak | [`1.4-dongu/1.4_dongu.ipynb`](1.4-dongu/1.4_dongu.ipynb) |
+| 1.5 | Sahte ajan kütüphanesi: gözlemi model mi yazıyor, araç mı? | [`1.5-sahte-ajan/1.5_sahte_ajan.ipynb`](1.5-sahte-ajan/1.5_sahte_ajan.ipynb) |
 
 ## Başlarken
 
