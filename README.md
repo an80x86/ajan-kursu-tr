@@ -11,6 +11,7 @@ Kursun akışı aynen takip ediliyor; seriyi bitiren kursun iki sertifikasını 
 | 1.3 | Araçlar: tarif, `@tool` dekoratörü, modelin aracı metinle çağırması | [`1.3-araclar/1.3_araclar.ipynb`](1.3-araclar/1.3_araclar.ipynb) |
 | 1.4 | Düşünce → Eylem → Gözlem: ReAct döngüsünü kendi kodumuzla kurmak | [`1.4-dongu/1.4_dongu.ipynb`](1.4-dongu/1.4_dongu.ipynb) |
 | 1.5 | Sahte ajan kütüphanesi: gözlemi model mi yazıyor, araç mı? | [`1.5-sahte-ajan/1.5_sahte_ajan.ipynb`](1.5-sahte-ajan/1.5_sahte_ajan.ipynb) |
+| 1.6 | smolagents ile ilk ajan: saat aracı + kendi aracımız, Space ve sertifika | [`1.6-ilk-ajan/1.6_ilk_ajan.ipynb`](1.6-ilk-ajan/1.6_ilk_ajan.ipynb) |
 
 ## Başlarken
 
