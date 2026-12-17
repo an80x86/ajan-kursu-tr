@@ -12,6 +12,7 @@ Kursun akışı aynen takip ediliyor; seriyi bitiren kursun iki sertifikasını 
 | 1.4 | Düşünce → Eylem → Gözlem: ReAct döngüsünü kendi kodumuzla kurmak | [`1.4-dongu/1.4_dongu.ipynb`](1.4-dongu/1.4_dongu.ipynb) |
 | 1.5 | Sahte ajan kütüphanesi: gözlemi model mi yazıyor, araç mı? | [`1.5-sahte-ajan/1.5_sahte_ajan.ipynb`](1.5-sahte-ajan/1.5_sahte_ajan.ipynb) |
 | 1.6 | smolagents ile ilk ajan: saat aracı + kendi aracımız, Space ve sertifika | [`1.6-ilk-ajan/1.6_ilk_ajan.ipynb`](1.6-ilk-ajan/1.6_ilk_ajan.ipynb) |
+| 2.1 | smolagents neden, kod ajanları: menü aracı, kod mu JSON mu, saat dilimi ve izinli modüller | [`2.1-kod-ajani/2.1_kod_ajani.ipynb`](2.1-kod-ajani/2.1_kod_ajani.ipynb) |
 
 ## Başlarken
 
