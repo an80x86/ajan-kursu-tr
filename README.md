@@ -14,6 +14,7 @@ Kursun akışı aynen takip ediliyor; seriyi bitiren kursun iki sertifikasını 
 | 1.6 | smolagents ile ilk ajan: saat aracı + kendi aracımız, Space ve sertifika | [`1.6-ilk-ajan/1.6_ilk_ajan.ipynb`](1.6-ilk-ajan/1.6_ilk_ajan.ipynb) |
 | 2.1 | smolagents neden, kod ajanları: menü aracı, kod mu JSON mu, saat dilimi ve izinli modüller | [`2.1-kod-ajani/2.1_kod_ajani.ipynb`](2.1-kod-ajani/2.1_kod_ajani.ipynb) |
 | 2.2 | Araçlar ve araç çağıran ajanlar: @tool, Tool sınıfı, ToolCallingAgent ile CodeAgent karşılaştırması | [`2.2-arac-ajani/2.2_arac_ajani.ipynb`](2.2-arac-ajani/2.2_arac_ajani.ipynb) |
+| 2.3 | Getirme ajanları (ajan destekli RAG): BM25 arama aracı, klasik RAG ile getirme ajanı karşılaştırması, Türkçe ekler | [`2.3-getirme-ajani/2.3_getirme_ajani.ipynb`](2.3-getirme-ajani/2.3_getirme_ajani.ipynb) |
 
 ## Başlarken
 
